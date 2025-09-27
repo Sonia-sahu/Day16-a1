@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+*.manifest
+*.spec
+
+# Django
+db.sqlite3
+*.log
+*.pot
+*.pyc
+*.mo
+*.swp
+media/
+staticfiles/
+local_settings.py
+
+# Virtualenv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# pytest
+.cache/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+*.orig
+*.rej
+*.bak
+*.tmp
+
+# Migrations (optional: include if you regenerate them often)
+**/migrations/*.pyc
+**/migrations/__pycache__/
