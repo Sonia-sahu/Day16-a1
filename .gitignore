@@ -23,6 +23,14 @@ media/
 staticfiles/
 local_settings.py
 
+# Flask
+instance/
+*.db
+*.sqlite3
+
+# Environment Variables
+.env
+
 # Virtualenv
 env/
 venv/
@@ -30,7 +38,7 @@ ENV/
 env.bak/
 venv.bak/
 
-# IDEs
+# IDEs and Editors
 .vscode/
 .idea/
 *.sublime-project
@@ -40,7 +48,7 @@ venv.bak/
 .cache/
 .pytest_cache/
 
-# OS
+# OS-specific
 .DS_Store
 Thumbs.db
 
@@ -53,3 +61,4 @@ Thumbs.db
 # Migrations (optional: include if you regenerate them often)
 **/migrations/*.pyc
 **/migrations/__pycache__/
+**/migrations/*.py
